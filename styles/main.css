@@ -586,3 +586,35 @@ button:focus-visible {
       margin-top: 20px;
   }
 }
+
+/* SEO Content Section */
+
+.info-section {
+    max-width: 680px;
+    margin: 30px auto;
+    padding: 28px;
+    line-height: 1.7;
+}
+
+.info-section h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.info-section h3 {
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.info-section p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .info-section {
+        padding: 20px;
+    }
+}
