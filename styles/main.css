@@ -618,29 +618,3 @@ button:focus-visible {
         padding: 20px;
     }
 }
-
-
-/* Reserve space to reduce layout shifts during component loading */
-
-.header-frame {
-    min-height: 100px;
-}
-
-.selection-frame {
-    min-height: 343px;
-}
-
-#privateCalculatorContainer {
-    min-height: 752px;
-}
-
-@media (max-width: 600px) {
-    .selection-frame {
-        min-height: 500px;
-    }
-
-    #privateCalculatorContainer {
-        min-height: 802px;
-    }
-}
-
