@@ -39,7 +39,6 @@ function money(value) {
 
 // Load all HTML components
 await Promise.all([
-    loadHTML("selectionContainer", "interface/selection/selectionContainer.html"),
     loadHTML("privateCalculatorContainer", "interface/private/privateSellerInputs.html"),
     loadHTML("resultsContainer", "interface/private/privateSellerResult.html"),
     loadHTML("businessCalculatorContainer", "interface/business/businessSellerInputs.html"),
