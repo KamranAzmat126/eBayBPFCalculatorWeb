@@ -27,6 +27,7 @@
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="stylesheet" href="styles/main.css">
   <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/selection.css">
   
   <script type="application/ld+json">
   {
@@ -85,7 +86,36 @@
 <main id="main-content">
   <!-- Selection container for Private or Business Seller -->
   
-  <div id="selectionContainer" class="selection-frame"></div>
+  <div class="selection-frame">
+    <section class="seller-section">
+  
+      <section class="intro">
+        <span class="eyebrow">SELL SMARTER</span>
+        <h1>eBay Fee Calculator UK</h1>
+        <p>Calculate eBay selling fees, Buyer Protection Fees and your potential profit before listing a product.</p>
+      </section>
+  
+      <h3>Choose your seller account</h3>
+  
+      <div class="seller-options">
+  
+        <button class="seller-card active" id="privateTab"
+                onclick="selectSeller('private')">
+          <span class="seller-icon">👤</span>
+          <strong>Private Seller</strong>
+          <small>Calculate BPF and selling profit</small>
+        </button>
+  
+        <button class="seller-card" id="businessTab"
+                onclick="selectSeller('business')">
+          <span class="seller-icon">🏪</span>
+          <strong>Business Seller</strong>
+          <small>Business fees and profitability</small>
+        </button>
+  
+      </div>
+    </section>
+  </div>
   
   
   <!-- Private Seller Input interface -->
