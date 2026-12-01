@@ -44,8 +44,7 @@ await Promise.all([
     loadHTML("privateCalculatorContainer", "interface/private/privateSellerInputs.html"),
     loadHTML("resultsContainer", "interface/private/privateSellerResult.html"),
     loadHTML("businessCalculatorContainer", "interface/business/businessSellerInputs.html"),
-    loadHTML("businessResultsContainer", "interface/business/businessSellerResult.html"),
-    loadHTML("seoContentContainer", "interface/seoContent.html")
+    loadHTML("businessResultsContainer", "interface/business/businessSellerResult.html")
 ]);
 
 // Load category names from the private API
