@@ -47,6 +47,8 @@ await Promise.all([
     loadHTML("businessResultsContainer", "interface/business/businessSellerResult.html")
 ]);
 
+document.getElementById("seoContent").style.visibility = "visible";
+
 // Load category names from the private API
 await initBusinessCategorySelectors();
 
